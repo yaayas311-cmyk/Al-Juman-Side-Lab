@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0755a6">
+  <meta name="description" content="Al-Juman Side Lab laboratory reporting application">
+  <title>Al-Juman Side Lab</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./logo.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="splash" class="splash"><img src="./logo.png" alt="Al-Juman Side Lab logo"><h1>Al-Juman Side Lab</h1><p>Medical Laboratory System</p><div class="loader"></div></div>
+  <div id="app" class="app hidden">
+    <aside class="sidebar">
+      <div class="brand"><img src="./logo.png" alt="Logo"><div><strong>Al-Juman Side Lab</strong><small>Medical Laboratory System</small></div></div>
+      <nav id="nav">
+        <button data-view="dashboard" class="nav-item active"><span>▦</span>Dashboard</button>
+        <button data-view="patients" class="nav-item"><span>♙</span>Patients</button>
+        <button data-view="newreport" class="nav-item"><span>✚</span>New Report</button>
+        <button data-view="reports" class="nav-item"><span>▤</span>Reports History</button>
+        <button data-view="tests" class="nav-item"><span>⚗</span>Test Management</button>
+        <button data-view="settings" class="nav-item"><span>⚙</span>Settings & Backup</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="lab-mini">مختبر الجمان الجانبي<br><b>Al-Juman Side Lab</b><small>Al-Saqalawiyah · Al-Shuhada Al-Thaniya</small><small>07831216789</small></div><button class="nav-item" data-view="about"><span>ⓘ</span>About</button></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div class="mobile-brand"><img src="./logo.png" alt=""><b>Al-Juman Side Lab</b></div><div class="topbar-right"><span class="status-dot"></span><span>Local Offline System</span><button class="icon-button" id="quickBackup" title="Export backup">⬇</button></div></header>
+      <div id="content" class="content"></div>
+      <footer>© 2026 Al-Juman Side Lab · Accurate Results … Better Care</footer>
+    </main>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
