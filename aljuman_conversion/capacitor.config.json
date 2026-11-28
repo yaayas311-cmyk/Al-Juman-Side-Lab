@@ -1,0 +1,6 @@
+{
+  "appId": "com.aljuman.sidelab",
+  "appName": "Al-Juman Side Lab",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
