@@ -1,0 +1,25 @@
+{
+  "name": "al-juman-side-lab",
+  "version": "1.0.0",
+  "description": "Al-Juman Side Lab web app packaged for Windows and Android",
+  "main": "electron-main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:windows": "electron-builder --win portable",
+    "build:android": "cap sync android"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/cli": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.aljuman.sidelab",
+    "productName": "Al-Juman Side Lab",
+    "directories": { "output": "dist" },
+    "files": ["index.html", "app.js", "styles.css", "logo.png", "report-template.jpg", "manifest.webmanifest", "sw.js", "electron-main.js", "capacitor.config.json"],
+    "win": { "target": ["portable"] }
+  }
+}
